@@ -221,3 +221,23 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Dataset files
+data/
+
+# Virtual environment
+.venv/
+
+# Apache Spark generated files
+spark-warehouse/
+metastore_db/
+derby.log
+
+# macOS system files
+.DS_Store
+
+# Environment variables
+.env
+
+# Saved machine learning models
+models/
