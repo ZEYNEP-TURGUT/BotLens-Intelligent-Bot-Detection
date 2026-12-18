@@ -1,0 +1,10 @@
+,value
+best_model,gbt
+features,features_tree
+decision_threshold,0.828
+test_accuracy,0.7559
+test_macro_f1,0.6968792391689865
+test_weighted_f1,0.7518686222829019
+test_bot_f1,0.5631241722446935
+test_roc_auc,0.7615432838463497
+test_pr_auc,0.6117270310627042
