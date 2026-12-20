@@ -1,532 +1,532 @@
 feature,importance
-log_followers_count,0.25162159176596505
-is_verified,0.07552704014484864
-log_tweet_count,0.05309775470376653
-description_word_count,0.045172212550415036
-description_length,0.03702043467011675
-log_following_count,0.03137788496959283
-log_following_per_day,0.03000933957561425
-log_listed_count,0.028388570389245422
-name_length,0.027788620731464053
-is_protected,0.022299511285243143
-log_tweets_per_day,0.02222069891106713
-log_following_follower_ratio,0.017499916368558237
-log_total_connections,0.01742890600216019
-description_hashtag_count,0.014876681995165012
-text: numtoken,0.01400218939147648
-account_age_days,0.012500812115192954
-log_follower_following_ratio,0.012122248663786556
-log_followers_per_day,0.011691062664254452
-has_pinned_tweet,0.011396630424604311
-has_default_profile_image,0.010430162527054978
-text: mentiontoken,0.010036946516964284
-text: blog,0.009613185237665092
-text: play,0.008622012236828342
-text: associate professor,0.008471119462813313
-username_length,0.008449299046842381
-text: urltoken,0.00771540482558016
-text: east,0.0073956739581052715
-description_mention_count,0.006018763472843878
-text: sustainable,0.005790401974390672
-text: science,0.0049731377584006494
-text: phd,0.004619884591102552
-text: research,0.004571128777976609
-text: ceo mentiontoken,0.004480252359693975
-text: editor mentiontoken,0.004468056874875878
-text: founder mentiontoken,0.004209341252847185
-text: weather,0.004057349514959175
-text: join,0.0039693159286389255
-text: animals,0.003936221808586334
-text: public,0.0037718097971769413
-text: channel,0.0036474380571399324
-text: team,0.0035552631193993336
-has_entities,0.0032118464132835384
-text: gaming,0.003084931312816736
-has_url,0.0030195828961551373
-text: author,0.003017654056646003
-text: tech,0.002972817289644957
-text: heart,0.0028529382685239368
-text: crime,0.0028526257135122377
-text: love,0.002837381019326495
-text: sometimes,0.0027997927202495546
-text: tidak,0.002560264798134767
-text: new york,0.0023790421611309433
-text: music,0.002378774686817315
-text: rugby,0.0023250776559104844
-has_description,0.0022761630067895575
-text: disease,0.0022192145759548777
-text: stock market,0.0020329808716950146
-text: tweets,0.0019066758479162084
-text: rt,0.0018818810191754516
-text: información,0.0017936481339065765
-text: ig mentiontoken,0.0017603839800785612
-text: see,0.0017142480177496646
-text: evolution,0.0015791818054873654
-text: fan,0.0015275037061587146
-text: new,0.0015033264856233492
-text: ltd,0.0014347282059196276
-text: fellow,0.0013774152489271674
-text: husband father,0.0013360661628263786
-username_underscore_count,0.0013356841651746974
-text: opinions,0.0013318335778458265
-text: director,0.001287060106103328
-text: video,0.00126020619787546
-text: mentiontoken co,0.0012518202404900138
-text: stories,0.0012337005203159506
-text: living,0.0011729630458658452
-text: cat,0.001129959547576209
-text: designer,0.0010916062643439698
-text: nacional,0.0010882303449377881
-text: affairs,0.0010754660414435116
-text: genetics,0.0010594276666907826
-text: dalam,0.0010540441715794456
-description_cashtag_count,0.0009721397207088326
-text: co uk,0.0009497282582513852
-username_digit_ratio,0.0009368741992374918
-text: founder,0.000875925066453262
-text: mostly,0.0008573028081231951
-text: official account,0.0008523057416761993
-text: politics,0.000849456403503552
-text: scotland,0.0008471242689564309
-text: like,0.0008339252859144527
-text: personal account,0.0008193373453313407
-text: live,0.0008127825520308854
-text: emergency,0.000793478539069712
-text: geek,0.0007782755614182874
-text: charity,0.0007761112884152155
-text: social justice,0.0007457006486853469
-text: club,0.0007257050291776548
-text: wildlife,0.0007167913380020951
-text: environmental,0.0006977269119150652
-text: professor,0.0006743983513525802
-text: woman,0.000616120512604815
-text: father,0.0005495484326865156
-text: robots,0.0005446394581796901
-text: person,0.0005363082327536896
-text: get,0.0005348797611802003
-text: etc,0.0005248143753819621
-text: researcher,0.0005201297419530395
-text: co,0.0005181554051594877
-text: robotics,0.0005129713436177294
-text: digital marketing,0.00050994771046113
-text: journalist,0.0005072692851846892
-text: country,0.0004953705867959029
-text: ex,0.0004860286656838927
-text: insta,0.0004856387923823185
-username_digit_count,0.0004827165933247239
-text: way,0.0004547274720372437
-text: book,0.00044812558587476397
-text: football,0.00041994065078299476
-text: في,0.00041967992902471334
-text: nature,0.00041839438046980073
-text: born,0.0004173754023021726
-text: numtoken mentiontoken,0.0004010574246125602
-text: mentiontoken fellow,0.0003789088463588359
+log_followers_count,0.25160078327144014
+is_verified,0.07552704014484798
+log_tweet_count,0.053102903970444475
+description_word_count,0.045127588015740606
+description_length,0.03701918197876216
+log_following_count,0.031414459218373304
+log_following_per_day,0.02998605338246953
+log_listed_count,0.028406987219877215
+name_length,0.027786031896743488
+is_protected,0.022284854798457748
+log_tweets_per_day,0.02222377824755593
+log_following_follower_ratio,0.017474216934023123
+log_total_connections,0.01741891227553821
+description_hashtag_count,0.014876681995164898
+text: numtoken,0.013994045363270062
+account_age_days,0.012502898029270477
+log_follower_following_ratio,0.012187074154176213
+log_followers_per_day,0.01170864469481399
+has_pinned_tweet,0.011396630424604332
+has_default_profile_image,0.01043016252705525
+text: mentiontoken,0.01008295688580162
+text: blog,0.009613185237665772
+text: play,0.008622012236827905
+text: associate professor,0.00847111946281353
+username_length,0.008439451558614393
+text: urltoken,0.007715404825579529
+text: east,0.0073956739581050295
+description_mention_count,0.0059674045871647265
+text: sustainable,0.005790401974390635
+text: science,0.00497313775840067
+text: phd,0.004619884591102338
+text: research,0.004571128777976611
+text: ceo mentiontoken,0.0044802523596948465
+text: editor mentiontoken,0.00446805687487608
+text: founder mentiontoken,0.004209341252847189
+text: weather,0.0040573495149591795
+text: join,0.003969315928638708
+text: animals,0.003936221808586167
+text: public,0.0037718097971769647
+text: channel,0.0036474380571394544
+text: team,0.003555263119399797
+has_entities,0.0032118464132839934
+text: gaming,0.0030849313128167377
+has_url,0.003019582896155297
+text: author,0.00301765405664645
+text: tech,0.002972817289645567
+text: heart,0.0028529382685239116
+text: crime,0.0028526257135122407
+text: love,0.002837381019326497
+text: sometimes,0.0027997927202493148
+text: tidak,0.0025602647981347692
+text: new york,0.0023790421611307256
+text: music,0.0023787746868168765
+text: rugby,0.002325077655910471
+has_description,0.002276134778707893
+text: disease,0.0022192145759544774
+text: stock market,0.00203298087169546
+text: tweets,0.0019066758479161408
+text: rt,0.0018818810191754533
+text: información,0.0017936481339067818
+text: ig mentiontoken,0.001760383980078786
+text: see,0.0017142480177501434
+text: evolution,0.0015791818054871455
+text: fan,0.00152750370615872
+text: new,0.0015033264856234812
+text: ltd,0.0014347282059196285
+text: fellow,0.001377415248926948
+text: husband father,0.001336066162826248
+username_underscore_count,0.0013356841651746304
+text: opinions,0.0013318335778458275
+text: director,0.0012870601061033406
+text: video,0.001260206197875461
+text: mentiontoken co,0.0012518202404897974
+text: stories,0.0012337005203159517
+text: living,0.0011729630458657168
+text: cat,0.0011299595475764278
+text: designer,0.0010916062643437298
+text: nacional,0.0010882303449379297
+text: affairs,0.0010754660414435126
+text: genetics,0.0010594276666910278
+text: dalam,0.0010540441715794467
+username_digit_ratio,0.001005360428891569
+description_cashtag_count,0.0009721397207088339
+text: co uk,0.0009497282582512706
+text: founder,0.0008812810846070781
+text: mostly,0.0008573028081231959
+text: official account,0.0008523057416762001
+text: politics,0.000849456403503553
+text: scotland,0.0008471242689564478
+text: like,0.0008339252859145069
+text: personal account,0.0008193373453313415
+text: live,0.000812782552030886
+text: emergency,0.0007934785390697145
+text: geek,0.0007782755614182881
+text: charity,0.0007761112884152147
+text: social justice,0.0007457006486851065
+text: club,0.0007257050291776554
+text: wildlife,0.0007167913380025588
+text: environmental,0.0006977269119150658
+text: professor,0.0006743983513528012
+text: woman,0.0006161205126045744
+text: father,0.0005495484326865161
+text: robots,0.0005446394581796906
+text: person,0.00053630823275369
+text: get,0.0005348797611802008
+text: etc,0.0005248143753820784
+text: researcher,0.00052012974195304
+text: co,0.0005181554051594887
+text: robotics,0.0005129713436177298
+text: digital marketing,0.0005099477104611304
+text: journalist,0.0005072692851851707
+text: country,0.0004953705867961566
+text: ex,0.0004860286656838929
+text: insta,0.00048563879238232825
+text: way,0.0004547282278619559
+text: book,0.0004481255858747642
+text: football,0.00041994065078299514
+text: في,0.00041967992902427136
+text: nature,0.0004183943804698011
+text: born,0.0004173754023021727
+username_digit_count,0.0004138014677866411
+text: numtoken mentiontoken,0.00040105742461256057
+text: mentiontoken fellow,0.00037890884635883616
 text: international,0.00037681090315991675
-text: writer,0.0003714169365904914
-text: open,0.0003710570940540594
-text: life,0.0003679409720460196
-text: good,0.0003563611301790809
-text: bbc,0.0003538698888120679
-text: stock,0.00035379580269132656
-text: former,0.0003475411437533826
-text: district,0.00033565702625129286
-text: host,0.0003354061097350906
-text: medicine,0.00033272982582714525
-text: information,0.0003300329061229225
-text: things,0.00032497081538648365
-text: profit,0.0003202436772976974
-text: artist,0.00031356114609920426
-text: world,0.0003107956470882511
-text: media,0.00029648848359790247
-text: social,0.00028663517282759613
-text: twitter account,0.000284585178195342
-text: youtube,0.0002802233030927681
-text: noticias,0.000279314705224271
-text: design,0.0002786363414537181
-text: writing,0.00027797979569361644
-text: free,0.00027270246137919287
-text: assistant,0.0002712973091966423
-description_url_count,0.00027105154726220096
-text: co host,0.000269519736378561
-text: dad,0.00025591514374661526
-text: award winning,0.00025495248675098616
-text: us,0.00024933592990264994
-text: improve,0.0002482922112251498
-text: best,0.00024231574568365892
-text: wife,0.00024113432578740375
-text: forex,0.00023946291705508746
-text: brain,0.00023635176765897037
-text: institute,0.00023609442069835886
-text: writer mentiontoken,0.0002300267737033494
-text: rts endorsements,0.000226406944942641
-text: god,0.00021749124476833098
-text: addr numtoken,0.00021425165250512116
-text: family,0.00021121611964732353
-text: owner,0.0002110511122498769
-text: studies,0.0002064551776669374
-text: community,0.00020248240009591287
-text: account,0.00020094609881192237
-text: deputy,0.00020024502397060948
+text: writer,0.0003714169365904947
+text: open,0.0003710570940538383
+text: life,0.00036794097204602606
+text: good,0.00035636113017908135
+text: bbc,0.0003538698888120682
+text: stock,0.0003537958026915669
+text: former,0.00034754114375338245
+text: district,0.00033565702625084785
+text: host,0.0003354061097350909
+text: medicine,0.00033272982582714043
+text: information,0.00033003290612292286
+text: things,0.000324970815386484
+text: profit,0.0003202436772976978
+text: artist,0.0003135611460992048
+text: world,0.00031079564708803295
+text: media,0.00029648848359790204
+text: social,0.0002866351728275964
+text: twitter account,0.0002845851781953422
+text: youtube,0.00028022330309276835
+text: noticias,0.0002793147052238366
+text: design,0.00027863634145372214
+text: writing,0.00027797979569361617
+text: free,0.00027270246137919146
+text: assistant,0.00027129730919664234
+description_url_count,0.0002710515472622012
+text: co host,0.00026951973637856123
+text: dad,0.0002559151437466155
+text: award winning,0.0002549524867509863
+text: us,0.0002493359299026586
+text: improve,0.00024829221122494053
+text: best,0.00024231574568389953
+text: wife,0.00024113432578740462
+text: forex,0.00023946291705531078
+text: brain,0.00023635176765897064
+text: institute,0.00023609442069835908
+text: writer mentiontoken,0.00023002677370287231
+text: rts endorsements,0.00022640694494240467
+text: god,0.00021749124476833057
+text: addr numtoken,0.00021425165250512225
+text: family,0.00021121611964732443
+text: owner,0.0002110511122498771
+text: studies,0.0002064551776669376
+text: community,0.00020248240009591306
+text: account,0.0002009460988119222
+text: deputy,0.0002002450239708303
 text: editor,0.000197470148954238
-text: reporter,0.00019641382835064772
-text: software,0.00019527381269978712
-text: scientist,0.0001921933047204705
-text: entertainment,0.0001903390600280371
-text: member mentiontoken,0.00018701190104297523
-text: society,0.00018643786349477196
-text: page,0.00018496745714900584
-text: urltoken urltoken,0.00018268068352101865
-text: staff,0.0001821785019200497
-text: washington,0.00018094379254534603
-text: numtoken th,0.00017859923814969342
-text: fb numtoken,0.00017817378978840818
-text: mentiontoken views,0.0001696268599194178
-text: bottom,0.00016807292200283558
-text: formerly,0.00016651099333446918
-text: twitter,0.00016589623714085663
-text: physician,0.00016588989022494295
-text: investor,0.00016528145552533442
-text: email,0.00016431030116094428
-text: head,0.00016215069200408694
-text: energy,0.00016000951630613667
-text: official twitter,0.00015825905074658394
-text: asst,0.00015809999418898359
-text: studying,0.00015686480817652285
-text: code,0.0001567058014573791
-text: researcher mentiontoken,0.00015148001714494227
-text: stocks,0.00015082287050576746
-text: general,0.00015071447126290265
-text: photographer,0.00014806999252264837
-text: great,0.0001473978778560247
-text: postdoc,0.00014564129092815443
-text: native,0.00014071495722390974
-text: senior,0.00013949522588990997
-text: south,0.00013877634757844111
-text: endorsement,0.00013711652589198822
-text: enthusiast,0.00013696442438481505
-text: people,0.00013078244651528953
-text: write,0.00013027521014873306
-text: herbal,0.00012881122414231736
-text: phd student,0.00012738421763971235
-text: anchor,0.00012699873952124678
-text: currently,0.00012310078594129475
-text: interested,0.00012277660202668586
-text: art,0.00012206136448857814
-text: based,0.0001217609542758611
-text: state,0.00012156722032184422
-text: robot,0.00012131395861909905
-text: adalah,0.00012122445822262849
-text: lover,0.00011860359587122433
-text: digital transformation,0.00011851265155395804
-text: sci,0.00011521920219998162
-text: researching,0.00011302004520634966
-text: medical,0.00011225894673592962
-text: game,0.00011212929733712326
-text: reporter mentiontoken,0.00011209299140180815
-text: center,0.00010960806795807515
-text: security,0.00010925117490255601
-text: به,0.00010909271829874482
-text: sport,0.00010784909276803447
-text: site,0.0001063724126612453
-text: environment,0.00010541671712426804
-text: feminist,0.00010456838232972057
-text: film,0.00010275957078650568
-text: arts,0.00010254032361063969
-text: instagram,0.00010233501124560624
-text: law,0.00010154981501858776
-text: orang,0.00010032228953126248
-text: professor mentiontoken,9.947256529952263e-05
-text: policy,9.873878266691145e-05
-text: husband,9.828841879036521e-05
-text: bot,9.812590863846807e-05
-text: analyst,9.354259804798408e-05
-text: mentiontoken mentiontoken,9.338763377660751e-05
-text: itu,9.173250840896363e-05
-text: personal,9.013655150563273e-05
-text: follow,8.839823708402954e-05
-text: member,8.619096652483068e-05
-text: sciences,8.507620710444001e-05
-text: previously,8.481134890092196e-05
-text: former mentiontoken,8.427965426960972e-05
-text: city,8.345525735542849e-05
-text: tv,8.33537619029725e-05
-text: kami,8.223828222524179e-05
-text: award,8.164861191454908e-05
-text: london,7.872358979349502e-05
-text: time,7.710911717920371e-05
-text: software engineer,7.690180215643793e-05
-text: historian,7.552870506490749e-05
-text: biology,7.349101470867259e-05
-text: government,7.338288402382666e-05
-text: uk,7.160082081993243e-05
-text: history,7.129623204288511e-05
-text: mundo,7.059761702373826e-05
-text: always,7.031903210941757e-05
-text: travel,7.013088316699424e-05
-text: host mentiontoken,6.950866549529472e-05
-text: culture,6.947869190113209e-05
-text: working,6.881796608374973e-05
-text: food,6.775873417831635e-05
-text: future,6.67610593526333e-05
-text: local,6.662375136666755e-05
-text: data analyst,6.650377041312862e-05
-text: please,6.529856196311696e-05
-text: secretary,6.485662244565531e-05
-text: africa,6.406718383249118e-05
-text: make,6.384597496580794e-05
-text: fd,6.37014009379397e-05
-text: urltoken mentiontoken,6.358120204269461e-05
-text: development,6.309460499477612e-05
-text: books,6.242017845230194e-05
-text: producer,6.207353657869406e-05
-text: pin numtoken,6.056726529418494e-05
-text: candidate,6.022974335240699e-05
-text: dengan,6.007256288433748e-05
-text: columnist,5.86105907292653e-05
-text: numtoken ca,5.8465807977707963e-05
-text: source,5.7689259654898e-05
-has_location,5.758790217567532e-05
-text: sports,5.588766523218609e-05
-text: assistant professor,5.5261899376528735e-05
-text: rights,5.4936096099521906e-05
-text: support,5.435081040971793e-05
-text: robotic,5.4174189134701166e-05
-text: fc,5.3667712366065225e-05
-text: mentiontoken ex,5.3178215509468694e-05
-text: associate,5.2722862834928046e-05
-text: building,5.231059474220388e-05
-text: mentiontoken host,5.2050136132782826e-05
-text: games,4.948308340460043e-05
-text: human rights,4.919935658929661e-05
-text: wine,4.8454853627082005e-05
-text: teaching,4.749364801724955e-05
-text: guy,4.7431398082232035e-05
-text: web,4.6384006051126554e-05
-text: office,4.566116503664251e-05
-text: human,4.479444630642807e-05
-text: since numtoken,4.338422277767702e-05
-text: views,4.24932825907195e-05
-text: proud,4.2129099076606744e-05
-text: radio,4.164774765849813e-05
-text: care,4.004711843868572e-05
-text: dm,3.940580176243616e-05
-text: latest,3.897161970605095e-05
-text: news,3.8864730601045685e-05
-text: anti,3.8364883174323395e-05
-text: activist,3.765429960759501e-05
-text: indonesia,3.764071282454407e-05
-text: fellow mentiontoken,3.731453781716811e-05
-text: passion,3.639194102867222e-05
-text: ada,3.467976246923234e-05
-text: call,3.4640297918867954e-05
-text: mentiontoken former,3.459088452711482e-05
-text: pro,3.356926399454898e-05
-text: events,3.251413252064388e-05
-text: since,3.213098734519438e-05
-text: european,3.202969815375764e-05
-text: political,3.160822976101544e-05
-text: communication,3.119230246783864e-05
-text: analytics,3.075827862842635e-05
-text: journalist mentiontoken,2.9845931268788836e-05
-text: centre,2.9538537832826524e-05
-text: alum,2.9319123229474112e-05
-text: learning,2.6918419749853984e-05
-text: university,2.6522200215381154e-05
-text: mission,2.444189447871287e-05
-text: making,2.2223066330149527e-05
-text: mentiontoken alum,2.175917812011131e-05
-text: investment,1.9414006443147208e-05
-text: director mentiontoken,1.8879955503542692e-05
-text: phd candidate,1.630822589833495e-05
-text: presenter,1.4391300693089792e-05
-text: american,1.0171574323523594e-05
-text: official,5.738049678624858e-06
-text: hard,5.302505954048637e-06
-text: story,9.44818553337049e-07
-text: mу,6.755335637028478e-07
-text: re,1.0592969020838962e-07
-text: mentiontoken interested,1.5510266813096218e-08
-text: mentiontoken numtoken,7.289308380506429e-09
-text: red,6.5681379930148764e-09
-text: justice,1.469000391572197e-10
-text: updates,0.0
-text: retired,0.0
-text: actor,0.0
-text: st,0.0
-text: méxico,0.0
-text: از,0.0
-text: که,0.0
-text: org,0.0
-text: france,0.0
-text: podcaster,0.0
-text: trader,0.0
-text: conservation,0.0
-text: nerd,0.0
-text: part,0.0
-text: chair,0.0
-text: biologist,0.0
-text: minister,0.0
-text: newsletter,0.0
-text: computational,0.0
-text: mentiontoken formerly,0.0
-text: yang,0.0
-text: trading,0.0
-text: producer mentiontoken,0.0
-text: política,0.0
-text: education,0.0
-has_invalid_account_date,0.0
-text: neuroscience,0.0
-text: health,0.0
+text: reporter,0.00019641382835064767
+text: software,0.0001952738126997873
+text: scientist,0.0001921933047204703
+text: entertainment,0.00019033906002803726
+text: member mentiontoken,0.0001870119010429754
+text: society,0.00018643786349477212
+text: page,0.000184967457149006
+text: urltoken urltoken,0.00018268068352101882
+text: staff,0.000182178501920532
+text: washington,0.00018094379254533747
+text: numtoken th,0.00017859923814969358
+text: fb numtoken,0.00017817378978840831
+text: mentiontoken views,0.0001696268599194147
+text: bottom,0.0001680729220028356
+text: formerly,0.00016651099333446902
+text: twitter,0.0001658962371408568
+text: physician,0.0001658898902249431
+text: investor,0.00016528145552533358
+text: email,0.00016431030116094422
+text: head,0.00016215069200432638
+text: energy,0.00016000951630613637
+text: official twitter,0.00015825905074658405
+text: asst,0.00015809999418876113
+text: studying,0.00015686480817652299
+text: code,0.00015670580145737923
+text: researcher mentiontoken,0.0001514800171449424
+text: stocks,0.0001508228705057676
+text: general,0.0001507144712629028
+text: photographer,0.0001480699925226485
+text: great,0.00014739787785602562
+text: postdoc,0.0001456412909281547
+text: native,0.00014071495722390987
+text: senior,0.0001394952258899101
+text: south,0.00013877634757844125
+text: endorsement,0.00013711652589198833
+text: enthusiast,0.00013696442438481621
+text: write,0.00013132819150925174
+text: people,0.0001307824465152887
+text: herbal,0.0001288112241423175
+text: phd student,0.00012738421763971202
+text: anchor,0.0001269987395212464
+text: reporter mentiontoken,0.00012446518968076795
+text: currently,0.00012310078594129486
+text: interested,0.00012277660202668665
+text: art,0.00012206136448857841
+text: based,0.00012176095427586121
+text: state,0.00012156722032184433
+text: robot,0.00012131395861909916
+text: adalah,0.0001212244582226286
+text: lover,0.00011860359587122444
+text: digital transformation,0.00011851265155395827
+text: sci,0.00011521920219998173
+text: researching,0.00011302004520634977
+text: medical,0.00011225894673593002
+text: game,0.00011212929733712337
+text: center,0.00010960806795807673
+text: security,0.0001092511749025561
+text: به,0.00010909271829874491
+text: sport,0.00010784909276803456
+text: site,0.00010637241266124539
+text: environment,0.0001054167171242681
+text: feminist,0.00010456838232972073
+text: film,0.0001027595707865061
+text: arts,0.00010254032361063978
+text: instagram,0.00010233501124560634
+text: law,0.00010154981501858786
+text: orang,0.00010032228953126254
+text: professor mentiontoken,9.947256529952068e-05
+text: policy,9.873878266691208e-05
+text: husband,9.82884187903653e-05
+text: bot,9.812590863846816e-05
+text: analyst,9.354259804798431e-05
+text: mentiontoken mentiontoken,9.338482759300813e-05
+text: itu,9.173250840896371e-05
+text: personal,9.013655150563281e-05
+text: follow,8.839823708402962e-05
+text: member,8.619096652483071e-05
+text: sciences,8.50762071044401e-05
+text: previously,8.481134890092246e-05
+text: former mentiontoken,8.427965426960979e-05
+text: city,8.345525735542857e-05
+text: tv,8.335376190297257e-05
+text: kami,8.223828222524196e-05
+text: award,8.164861191454897e-05
+text: london,7.872358979349509e-05
+text: time,7.710911717920378e-05
+text: software engineer,7.69018021564395e-05
+text: historian,7.552870506490755e-05
+text: biology,7.349101470867265e-05
+text: government,7.338288402382708e-05
+text: uk,7.16008208199325e-05
+text: history,7.12962320428844e-05
+text: mundo,7.059761702373822e-05
+text: always,7.031903210941764e-05
+text: travel,7.01308831669949e-05
+text: host mentiontoken,6.950866549529478e-05
+text: culture,6.947869190113166e-05
+text: working,6.881796608375019e-05
+text: food,6.775785143591931e-05
+text: future,6.67610593526336e-05
+text: local,6.66237513666676e-05
+text: data analyst,6.650377041312869e-05
+text: please,6.529856196311703e-05
+text: secretary,6.485662244565538e-05
+text: africa,6.406718383249123e-05
+text: make,6.3845974965808e-05
+text: fd,6.370140093793976e-05
+text: urltoken mentiontoken,6.358120204269468e-05
+text: development,6.309460499477616e-05
+text: books,6.2420178452302e-05
+text: producer,6.207353657869412e-05
+text: pin numtoken,6.0567265294184995e-05
+text: candidate,6.0229743352407076e-05
+text: dengan,6.007256288433776e-05
+text: columnist,5.861059072926535e-05
+text: numtoken ca,5.846580797770802e-05
+text: source,5.7689259654898056e-05
+has_location,5.7582138629794634e-05
+text: sports,5.588766523218614e-05
+text: assistant professor,5.526189937652878e-05
+text: rights,5.493609609952196e-05
+text: support,5.435081040971798e-05
+text: robotic,5.417418913470264e-05
+text: fc,5.366771236606528e-05
+text: mentiontoken ex,5.317821550946874e-05
+text: associate,5.272286283492809e-05
+text: building,5.231059474220393e-05
+text: mentiontoken host,5.2050136132782874e-05
+text: games,4.9483083404600636e-05
+text: human rights,4.919935658929665e-05
+text: wine,4.845485362708205e-05
+text: teaching,4.749364801724959e-05
+text: guy,4.7431398082232075e-05
+text: web,4.638400605112603e-05
+text: office,4.566116503664293e-05
+text: human,4.479444630642811e-05
+text: since numtoken,4.338422277767706e-05
+text: views,4.249328259071954e-05
+text: proud,4.2129099076606785e-05
+text: radio,4.164774765849772e-05
+text: care,4.004711843868579e-05
+text: dm,3.940580176243648e-05
+text: latest,3.8971619706050984e-05
+text: news,3.886404960361289e-05
+text: anti,3.836488317432389e-05
+text: activist,3.765429960759504e-05
+text: indonesia,3.764071282454411e-05
+text: fellow mentiontoken,3.7314537817170195e-05
+text: passion,3.6391941028672253e-05
+text: ada,3.4679762469231705e-05
+text: call,3.464029791886804e-05
+text: mentiontoken former,3.459088452711485e-05
+text: pro,3.356926399454901e-05
+text: events,3.2514132520643914e-05
+text: since,3.213098734519376e-05
+text: european,3.2029698153757666e-05
+text: political,3.160822976101594e-05
+text: communication,3.119230246783867e-05
+text: analytics,3.0758278628426124e-05
+text: journalist mentiontoken,2.9845931268788863e-05
+text: centre,2.953853783282637e-05
+text: alum,2.931912322947414e-05
+text: learning,2.69184197498539e-05
+text: university,2.65222002153814e-05
+text: mission,2.4441894478712865e-05
+text: making,2.2223066330149547e-05
+text: mentiontoken alum,2.175917812011133e-05
+text: investment,1.9414006443147137e-05
+text: director mentiontoken,1.8879955503542733e-05
+text: phd candidate,1.6308225898334967e-05
+text: presenter,1.4391300693089804e-05
+text: american,1.0171574323523584e-05
+text: official,5.738049678624817e-06
+text: hard,5.3025059540486416e-06
+text: story,9.448185533370565e-07
+text: mу,6.755335637028485e-07
+text: instagram mentiontoken,2.2261584916370695e-07
+text: re,1.059296902083966e-07
+text: mentiontoken interested,1.5510266813096523e-08
+text: mentiontoken numtoken,7.289308380506694e-09
+text: red,6.568137993014882e-09
+text: justice,1.4690003915713387e-10
+text: cognitive,0.0
+text: psychology,0.0
+text: sap,0.0
+text: illustrator,0.0
+text: college,0.0
+text: truth,0.0
+text: jesus,0.0
+text: comics,0.0
 text: communities,0.0
-text: phd mentiontoken,0.0
-text: african,0.0
-text: mentiontoken author,0.0
+text: nude,0.0
+text: west,0.0
+text: fighting,0.0
+text: ph,0.0
+text: education,0.0
+text: maker,0.0
+text: mentiontoken opinions,0.0
+text: در,0.0
+text: foreign,0.0
+text: amante,0.0
+has_invalid_account_date,0.0
+text: paris,0.0
+text: emmy,0.0
+text: hate,0.0
+text: cell,0.0
+text: info mentiontoken,0.0
+text: home,0.0
+text: one,0.0
+text: married,0.0
+text: service,0.0
+text: economics,0.0
+text: covid,0.0
+text: economy,0.0
+text: white,0.0
+text: iso,0.0
+text: dedicated,0.0
+text: loves,0.0
+text: mentiontoken phd,0.0
+text: national,0.0
+text: creator,0.0
+text: prof,0.0
+text: health,0.0
+text: comunicación,0.0
+text: neuroscience,0.0
+text: feed,0.0
+text: series,0.0
+text: change,0.0
+text: first,0.0
+text: fun,0.0
+text: president mentiontoken,0.0
+text: interests,0.0
+text: ig,0.0
+text: numtoken urltoken,0.0
+text: newsletter urltoken,0.0
+text: commodities,0.0
+text: cricket,0.0
+text: mejor,0.0
+text: co founder,0.0
+text: post,0.0
+text: black,0.0
+text: th,0.0
+text: podcast,0.0
+text: movies,0.0
+text: ecology,0.0
+text: photography,0.0
+text: storyteller,0.0
+text: hidup,0.0
+text: right,0.0
+text: که,0.0
+text: know,0.0
+text: formerly mentiontoken,0.0
+text: stuff,0.0
+text: vida,0.0
+text: musician,0.0
+text: cuenta,0.0
+text: climate,0.0
+text: ex mentiontoken,0.0
+text: york,0.0
+text: singer,0.0
+text: periodista,0.0
 text: prof mentiontoken,0.0
 text: rt endorsement,0.0
 text: mentiontoken tweets,0.0
 text: journalism,0.0
-text: show,0.0
-text: times,0.0
-text: info mentiontoken,0.0
-text: oficial,0.0
-text: series,0.0
-text: storyteller,0.0
-text: interests,0.0
-text: cognitive,0.0
-text: ph,0.0
-text: co founder,0.0
-text: loves,0.0
-text: podcast,0.0
-text: economy,0.0
-text: psychology,0.0
-text: west,0.0
-text: sap,0.0
+text: minister,0.0
+text: newsletter,0.0
+text: go,0.0
+text: computational,0.0
+text: mentiontoken formerly,0.0
+text: phd mentiontoken,0.0
+text: rts,0.0
+text: mentiontoken author,0.0
+text: african,0.0
+text: biologist,0.0
+text: department,0.0
+text: من,0.0
+text: correspondent,0.0
+text: dev,0.0
+text: actor,0.0
+text: retired,0.0
+text: nerd,0.0
+text: work,0.0
+text: part,0.0
+text: updates,0.0
+text: chair,0.0
+text: contact,0.0
+text: space,0.0
+text: dms,0.0
+text: freelance,0.0
+text: numtoken years,0.0
+text: cancer,0.0
+text: player,0.0
 text: info,0.0
 text: lab,0.0
+text: times,0.0
+text: show,0.0
+text: oficial,0.0
+text: past,0.0
 text: winning,0.0
+text: animal,0.0
+text: financial,0.0
+text: covering,0.0
 text: mom,0.0
-text: periodista,0.0
-text: singer,0.0
-text: york,0.0
-text: ex mentiontoken,0.0
-text: formerly mentiontoken,0.0
-text: instagram mentiontoken,0.0
-text: cuenta,0.0
-text: musician,0.0
-text: department,0.0
-text: vida,0.0
-text: stuff,0.0
-text: know,0.0
-text: untuk,0.0
-text: trader investor,0.0
-text: go,0.0
-text: climate,0.0
-text: bukan,0.0
-text: aku,0.0
-text: iso numtoken,0.0
-text: ini,0.0
-text: akun,0.0
-text: dari,0.0
-text: yg,0.0
-text: cuenta oficial,0.0
+text: از,0.0
+text: investor entrepreneur,0.0
+text: méxico,0.0
+text: crypto,0.0
+text: mentiontoken urltoken,0.0
+text: old,0.0
+text: blm,0.0
+text: endorsements,0.0
+text: clinical,0.0
+text: united,0.0
 text: cats,0.0
-text: contact,0.0
-text: hidup,0.0
-text: numtoken years,0.0
-text: market,0.0
-text: gamer,0.0
-text: compte,0.0
-text: rts,0.0
+text: neuroscientist,0.0
 text: breaking,0.0
 text: mentiontoken org,0.0
-text: network,0.0
+text: student,0.0
+text: sustainability,0.0
+text: compte,0.0
+text: passionate,0.0
+text: gamer,0.0
+text: market,0.0
+text: president,0.0
 text: monitored,0.0
-text: parliament,0.0
-text: talk,0.0
-text: right,0.0
-text: investor entrepreneur,0.0
-text: در,0.0
-text: innovation,0.0
-text: believe,0.0
 text: mother,0.0
-text: cell,0.0
-text: united,0.0
-text: clinical,0.0
-text: blm,0.0
-text: old,0.0
+text: believe,0.0
+text: network,0.0
+text: innovation,0.0
+text: talk,0.0
+text: parliament,0.0
 text: suka,0.0
 text: lebih,0.0
-text: neuroscientist,0.0
-text: sustainability,0.0
-text: student,0.0
+text: st,0.0
+text: years,0.0
+text: france,0.0
+text: podcaster,0.0
+text: trader,0.0
+text: conservation,0.0
+text: cuenta oficial,0.0
+text: producer mentiontoken,0.0
+text: política,0.0
+text: trading,0.0
+text: yang,0.0
+text: akun,0.0
+text: untuk,0.0
+text: trader investor,0.0
+text: addr,0.0
+text: dari,0.0
+text: yg,0.0
+text: iso numtoken,0.0
+text: ini,0.0
+text: aku,0.0
+text: bukan,0.0
 text: berita,0.0
 text: bc numtoken,0.0
 text: аnd,0.0
 text: informasi,0.0
 text: mе,0.0
-text: addr,0.0
-text: crypto,0.0
-text: mentiontoken urltoken,0.0
-text: endorsements,0.0
-text: من,0.0
-text: cancer,0.0
-text: correspondent,0.0
-text: covering,0.0
-text: player,0.0
-text: passionate,0.0
-text: dev,0.0
-text: dms,0.0
-text: freelance,0.0
-text: nude,0.0
-text: foreign,0.0
-text: hate,0.0
-text: years,0.0
-text: th,0.0
-text: black,0.0
-text: cricket,0.0
-text: commodities,0.0
-text: fun,0.0
-text: movies,0.0
-text: photography,0.0
-text: post,0.0
-text: college,0.0
-text: married,0.0
-text: covid,0.0
-text: numtoken urltoken,0.0
-text: one,0.0
-text: comics,0.0
-text: jesus,0.0
-text: work,0.0
-text: ig,0.0
-text: mentiontoken phd,0.0
-text: comunicación,0.0
-text: feed,0.0
-text: dedicated,0.0
-text: first,0.0
-text: white,0.0
-text: iso,0.0
-text: past,0.0
-text: emmy,0.0
-text: truth,0.0
-text: president mentiontoken,0.0
-text: space,0.0
-text: financial,0.0
-text: animal,0.0
-text: home,0.0
-text: president,0.0
-text: change,0.0
-text: amante,0.0
-text: fighting,0.0
-text: mentiontoken opinions,0.0
-text: maker,0.0
-text: ecology,0.0
-text: service,0.0
-text: mejor,0.0
-text: newsletter urltoken,0.0
-text: economics,0.0
-text: national,0.0
-text: creator,0.0
-text: prof,0.0
-text: illustrator,0.0
-text: paris,0.0
+text: org,0.0
