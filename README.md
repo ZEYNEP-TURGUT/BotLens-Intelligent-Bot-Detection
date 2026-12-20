@@ -74,7 +74,7 @@ load_raw → preprocess → engineer_features → build_text_features → train 
 |---|---|
 | `load_raw` | Reads JSON / CSV with an explicit schema (avoids a second pass for schema inference) |
 | `preprocess` | Inner join on `id`, drops `withheld` (99.99 % null), flattens `public_metrics`, null → empty text, timestamp conversion (UTC), `log1p` transform, text cleaning (URLs → `urltoken`, mentions → `mentiontoken`, numbers → `numtoken`) |
-| `engineer_features` | 33 features: follower/following ratios, account age and activity rates, username statistics, profile completeness flags, default profile image, entity counts, invalid-date flag, log-transformed ratios. Invalid creation dates are imputed with the **train-only** median |
+| `engineer_features` | 33 engineered features (31 profile features enter the models: the 6 raw ratio/rate columns are used only in `log1p` form, plus the 4 log-count columns from `preprocess`): follower/following ratios, account age and activity rates, username statistics, profile completeness flags, default profile image, entity counts, invalid-date flag, log-transformed ratios. Invalid creation dates are imputed with the **train-only** median |
 | `build_text_features` | `RegexTokenizer` (Unicode letters) → multilingual `StopWordsRemover` (14 languages) → bigrams → deterministic vocabulary (top 20,000 terms by document frequency, `minDF = 20`) → `IDF`; `StandardScaler` for profile features; ANOVA-based `UnivariateFeatureSelector` (500 terms) for tree models. **Fitted on train only** |
 | `train` | Class-weighted training (`weightCol`, weights computed from train) |
 | `evaluate` | Confusion matrix computed in Spark; per-class, macro and weighted accuracy / precision / recall / F1; exact ROC-AUC and PR-AUC |
